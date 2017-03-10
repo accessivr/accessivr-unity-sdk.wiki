@@ -44,16 +44,21 @@ Export Object ボタンを押すと Unity プロジェクトの中に、`[Object
 
 ## 360°ビデオの視線を解析する
 
-### VideoEyeTracker を追加
+### VideoEyeTracker コンポーネントを追加
 
-video id を設定します。
+VideoAnalyzer コンポーネントに video id を設定します。
 
-### VideoObserver を追加
+### VideoObserver コンポーネントを追加
 
+Video の状態を監視するため VideoObserver コンポーネントを追加します。  
 MovieTextureObserver がデフォルトで存在しますが、MovieTexture では機能不足なため、満足な解析が出来ないと思われるので、Unity で比較的よく使われている AVPro Video と EasyMovieTexture 用のコンポーネントが存在します。  
 各 Asset が存在しない場合にはエラーになるので、`AccessiVR/Scripts/video` の中に拡張子を変更してあるので、使用する際には拡張子を `.cs_` から `.cs` に変更してお使いください。  
 ＊ Unity5.6 で追加される VideoPlayer は対応予定です。
 
 #### AVPro Video の場合
 
+MediaPlayer コンポーネントが付いている GameObject に AVProVideoObserver コンポーネントを追加します。
+
 #### EasyMovieTexture の場合
+
+MediaPlayer Ctrl コンポーネントが付いている GameObject に EasyMovieTextureObserver コンポーネントを追加します。
