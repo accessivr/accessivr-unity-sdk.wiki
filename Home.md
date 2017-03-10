@@ -43,3 +43,17 @@ Export Object ボタンを押すと Unity プロジェクトの中に、`[Object
 オブジェクトファイルは ObjectTracker コンポーネントごとにはき出す必要がありますが、全部の解析したい Mesh を一つのコンポーネントでまとめてしまうとオブジェクトファイルの書き出しに時間がかかってしまうので、細かく分けることをおすすめします。
 
 ## 360°ビデオの視線を解析する
+
+### VideoEyeTracker を追加
+
+video id を設定します。
+
+### VideoObserver を追加
+
+MovieTextureObserver がデフォルトで存在しますが、MovieTexture では機能不足なため、満足な解析が出来ないと思われるので、Unity で比較的よく使われている AVPro Video と EasyMovieTexture 用のコンポーネントが存在します。  
+各 Asset が存在しない場合にはエラーになるので、`AccessiVR/Scripts/video` の中に拡張子を変更してあるので、使用する際には拡張子を `.cs_` から `.cs` に変更してお使いください。  
+＊ Unity5.6 で追加される VideoPlayer は対応予定です。
+
+#### AVPro Video の場合
+
+#### EasyMovieTexture の場合
