@@ -26,7 +26,20 @@ string playerId = AccessiVRCore.Instance.CreatePlayerId();
 ※ SectionIdは任意の文字列を指定することができますが、同一アプリケーション内で重複したIDを指定してしまうと集計結果がおかしくなってしまうのでご注意下さい。
 
 ```
-AccessiVRCore.Instance.StartPlayerCapture(string playerId, string sectionId);
+AccessiVRCore.Instance.StartPlayerCapture(string playerId, string sectionId, (out string type, out Vector3 position, out Vector3 direction) =>
+{
+  // SteamVR の場合
+  var steamVrCamera = FindObjectOfType<SteamVR_Camera>();
+
+  // VRDevice の model 
+  type = VRDevice.model;
+
+  // HMD の position を指定
+  position = steamVrCamera.transform.position;
+
+  // HMD の 向きを指定
+  direction = steamVrCamera.transform.rotation * Vector3.forward;
+});
 ```
 
 ### トラッキングの終了
