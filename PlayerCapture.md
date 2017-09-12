@@ -16,7 +16,7 @@ AccessiVR ではプレイヤーの動きを解析する際に、下記のステ�
 集計する際にはユニークなIDが必要なので `CreatePlayerId()` を使用して、ユニークなIDを生成します。  
 その他のAPIでも使用します。
 
-```
+```cs
 string playerId = AccessiVRCore.Instance.CreatePlayerId();
 ```
 
@@ -25,7 +25,7 @@ string playerId = AccessiVRCore.Instance.CreatePlayerId();
 トラッキングの開始時には先程生成した `PlayerId` とともに、集計用のユニークなID(SectionIdと呼称しています)を指定します。   
 ※ SectionIdは任意の文字列を指定することができますが、同一アプリケーション内で重複したIDを指定してしまうと集計結果がおかしくなってしまうのでご注意下さい。
 
-```
+```cs
 AccessiVRCore.Instance.StartPlayerCapture(string playerId, string sectionId, (out string type, out Vector3 position, out Vector3 direction) =>
 {
   // SteamVR の場合
@@ -46,7 +46,7 @@ AccessiVRCore.Instance.StartPlayerCapture(string playerId, string sectionId, (ou
 
 トラッキングの終了時には開始時に指定したパラメーターと同じ値を指定します。
 
-```
+```cs
 AccessiVRCore.Instance.StopPlayerCapture(string playerId, string sectionId);
 ```
 
@@ -58,7 +58,7 @@ AccessiVRCore.Instance.StopPlayerCapture(string playerId, string sectionId);
 `eventId` は任意の文字列を指定することができます。 
 `x, y, z`の引数はイベントがどこで発生したかを記録できます。
 
-```
+```cs
 AccessiVRCore.Instance.PlayerEvent(string playerId, string sectionId, string eventId, float x, float y, float z);
 ```
 

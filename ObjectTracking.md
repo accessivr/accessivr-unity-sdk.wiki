@@ -9,7 +9,7 @@ AccessiVR では3Dオブジェクトへの視線を解析する際に、下記�
 
 対象物に視線が下記の `TrackObjectGaze` 関数にユニークなObjectId(任意)を送信して、対象がどれくらい見られているのかを集計します。
 
-```
+```cs
 AccessiVRCore.TrackObjectGaze(string objectId);
 ```
 
@@ -26,7 +26,7 @@ AccessiVRCore.TrackObjectGaze(string objectId);
 まずはCameraなどVRにおいて目となるコンポーネントにRayを飛すスクリプトを作成します。
 
 Raycast の Script 作成
-```
+```cs
 using Dazzle.AccessiVRRuntime;
 using UnityEngine;
 
@@ -50,7 +50,7 @@ public class ObjectDetectRaycaster : MonoBehaiviour
 Cameraコンポーネントが付いているGameObjectに `ObjectDetectRaycaster` を付けます。
 
 `ObjectId` を保持するだけの C# Script 作成
-```
+```cs
 using UnityEngine;
 
 public class ObjectData : MonoBehaiviour

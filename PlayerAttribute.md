@@ -5,7 +5,7 @@
 
 任意のタイミングで下記の `PlayerAttribute` 関数を呼び出します。
 
-```
+```cs
 AccessiVRCore.Instance.PlayerAttribute(string playerId, GenderType gender, AgeType age);
 ```
 
