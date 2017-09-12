@@ -58,4 +58,4 @@ public class ObjectData : MonoBehaiviour
     public string ObjectId;
 }
 ```
-視線を計測する対象物に、 `ObjetData` コンポーネントを付けて、LayerをAccessiVRに設定して、Colliderがない場合は追加します。
+視線を計測する対象物に、 `ObjectData` コンポーネントを付けて、LayerをAccessiVRに設定して、Colliderがない場合は追加します。
