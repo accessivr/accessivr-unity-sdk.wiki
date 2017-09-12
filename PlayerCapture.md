@@ -55,7 +55,7 @@ AccessiVRCore.Instance.StopPlayerCapture(string playerId, string sectionId);
 トラッキング中にはイベントを発行することができます。  
 このイベントはどのプレイヤーがどのタイミングでイベントを発行したのかが解析できます。
 
-eventIdは任意の文字列を指定することができます。 
+`eventId` は任意の文字列を指定することができます。 
 `x, y, z`の引数はイベントがどこで発生したかを記録できます。
 
 ```
