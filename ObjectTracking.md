@@ -30,7 +30,7 @@ Raycast の Script 作成
 using Dazzle.AccessiVRRuntime;
 using UnityEngine;
 
-public class ObjectDetectRaycaster : MonoBehaiviour
+public class ObjectDetectRaycaster : MonoBehaviour
 {
     void Update()
     {
@@ -53,7 +53,7 @@ Cameraコンポーネントが付いているGameObjectに `ObjectDetectRaycaste
 ```cs
 using UnityEngine;
 
-public class ObjectData : MonoBehaiviour
+public class ObjectData : MonoBehaviour
 {
     public string ObjectId;
 }
