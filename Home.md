@@ -16,4 +16,3 @@ AccessiVRではサーバーにデータを送信するため、認証のため**
 * [[360°ビデオの視線を解析する|VideoTracking]]
 * [[3Dオブジェクトへの視線を解析する|ObjectTracking]]
 * [[プレイヤーの動きを解析する|PlayerCapture]]
-* [[ユーザー属性を解析する|PlayerAttribute]]
